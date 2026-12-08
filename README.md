@@ -1,5 +1,11 @@
 # Linked lists
 
+<div class="github-only">
+
+[Read it online](https://elaborate-palmier-dba3e3.netlify.app/)
+
+</div>
+
 ## Data structures
 
 In programming, a data structure defines how a program handles a collection of data. 

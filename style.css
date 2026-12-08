@@ -13,3 +13,8 @@
 pre {
 	tab-size: 4;
 }
+
+/* shown on GitHub, hidden in the web version */
+.github-only {
+	display: none;
+}
