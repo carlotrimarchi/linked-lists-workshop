@@ -1,0 +1,15 @@
+/* Additions to retro.css */
+
+/* inline code: retro.css leaves it unstyled */
+:not(pre) > code {
+	padding: 0.1em 0.35em;
+	border-radius: 3px;
+	background-color: rgba(255, 255, 255, 0.1);
+	color: #f0c674;
+	font-size: 0.9em;
+}
+
+/* code blocks use tabs (42 Norm): show them 4 columns wide */
+pre {
+	tab-size: 4;
+}
